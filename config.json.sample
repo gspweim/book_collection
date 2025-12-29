@@ -1,0 +1,9 @@
+{
+	"ROOMS_DIR" : "/home/someuser/place_for_room_textfiles/",
+	"DB_CONFIG": {
+		"host": "localhost",
+		"user": "dbuser",
+		"password": "dbpassword",
+		"database": "biblio"
+	}
+}

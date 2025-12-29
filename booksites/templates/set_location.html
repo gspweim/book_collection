@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Set Location</h2>
+
+<form method="POST" action="{{ url_for('set_location') }}">
+    <div style="display:flex; gap:40px;">
+        <!-- Book list -->
+        <div style="flex:3;">
+            <table border="1" cellpadding="5">
+                <tr>
+                    <th>Set</th>
+                    <th>Cover</th>
+                    <th>Title</th>
+                    <th>Authors</th>
+                    <th>Subjects</th>
+                </tr>
+                {% for book in books %}
+                <tr>
+                    <td><input type="checkbox" name="set_books" value="{{ book.id }}"></td>
+                    <td>
+                        {% if book.large_url %}
+                          <img src="{{ book.large_url }}" alt="cover" style="height:100px;">
+                        {% endif %}
+                    </td>
+                    <td>{{ book.title }}</td>
+                    <td>{{ book.authors }}</td>
+                    <td>{{ book.subjects }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+
+        <!-- Location inputs -->
+        <div style="flex:1;">
+            <h3>Set Location</h3>
+            <label>Room:<br>
+                <input type="text" name="room" value="">
+            </label><br><br>
+            <label>Book Shelf:<br>
+                <input type="text" name="book_shelf" required>
+            </label><br><br>
+            <label>Shelf:<br>
+                <input type="text" name="shelf">
+            </label><br><br>
+            <button type="submit">Save Changes</button>
+        </div>
+    </div>
+</form>
+{% endblock %}

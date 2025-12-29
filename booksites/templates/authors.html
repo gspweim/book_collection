@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Authors</h2>
+<ul>
+  {% for author in authors %}
+    <li>
+      <a href="{{ url_for('search_by_author', author=author.name) }}">
+        {{ author.name }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,940 @@
+id,name,url,ranking,mapped_genre
+1,Comparative Government,,361,Politics / Government
+2,Political Science,,134,Politics / Government
+4,Law,,1693,Law
+6,Jurisprudence,,1641,Law
+8,Fiction,,1,Fiction
+9,Fiction Fantasy General,,17,Fantasy
+10,Fiction Fantasy Epic,,29,Fantasy
+11,Civil War,,155,Military / War
+12,Fantasy Fiction,,10,Fantasy
+13,Adventure Stories,,32,Adventure
+15,Imaginary Wars and Battles,,37,Military / War
+16,Fantasy,,7,Fantasy
+17,Fiction Science Fiction General,,5,Science Fiction
+18,American Literature,,25,Fiction
+19,Physics,,2071,Science & Mathematics
+20,Handbooks Manuals,,122,Technology / Engineering
+26,Physics Outlines Syllabi Etc.,,2072,Science & Mathematics
+28,Long Now Manual for Civilization,,12,Technology / Engineering
+31,Analytic Chemistry,,718,Science & Mathematics
+32,Laboratory Manuals,,1679,Technology / Engineering
+33,Chemistry Analytic Laboratory Manuals,,920,Science & Mathematics
+34,Analytical Chemistry,,719,Science & Mathematics
+35,Analytical Chemistry Techniques,,720,Science & Mathematics
+37,Juvenile Fiction,,16,Fiction
+39,Children's Stories,,86,Children’s / Juvenile
+40,Children's Fiction,,9,Fiction
+41,Dragons Fiction,,222,Fantasy
+42,Chemistry,,351,Science & Mathematics
+43,Chemistry Physical and Theoretical,,924,Science & Mathematics
+46,Computer Software,,1030,Military / War
+52,Computer Software Industry,,1031,Military / War
+55,Young Adults,,617,Young Adult
+61,Fiction Humorous General,,164,Fiction
+62,Fiction Coming of Age,,65,Fiction
+63,Computer Industry Fiction,,1024,Fiction
+64,United States Fiction,,602,Fiction
+65,Fiction General,,3,Fiction
+69,Fiction Thrillers Suspense,,45,Fiction
+70,Fiction Men's Adventure,,1324,Fiction
+71,American Poetry,,322,Poetry
+72,Poetry,,279,Poetry
+75,Poetry (poetic Works by One Author),,280,Poetry
+84,Grandparent-grandchild Relationship,,1456,Romance
+85,Mother-daughter Relationship,,272,Romance
+87,Domestic Fiction,,70,Fiction
+88,Fiction Sagas,,166,Fiction
+89,Mothers and Daughters Fiction,,181,Fiction
+90,Grandparents Fiction,,433,Fiction
+91,Friendship Fiction,,120,Fiction
+92,Louisiana Fiction,,265,Fiction
+93,American Science Fiction,,33,Science Fiction
+94,Science Fiction American,,2254,Science Fiction
+95,Fiction Science Fiction Short Stories,,1330,Science Fiction
+96,Fiction Science Fiction Collections & Anthologies,,1329,Science Fiction
+98,Cyberspace,,1106,Science Fiction
+104,Adventure,,146,Adventure
+105,Fiction Visionary & Metaphysical,,242,Fiction
+106,Shangri-la (imaginary Place) Fiction,,2283,Fiction
+107,Fiction Action & Adventure,,55,Fiction
+113,English Literature,,28,Fiction
+116,English Fantasy Fiction,,54,Fantasy
+122,Wilder Laura Ingalls 1867-1957 Juvenile Literature,,2583,Fiction
+124,United States Description and Travel Juvenile Literature,,2495,Fiction
+126,United States Social Life and Customs Juvenile Literature,,2507,Fiction
+129,Biography,,40,Biography / Memoir
+140,Cancer Patients Biography,,893,Biography / Memoir
+145,Tumors in Children,,2479,Children’s / Juvenile
+147,Personal Memoirs,,515,Biography / Memoir
+156,Adventurers,,659,Adventure
+163,Genetic Engineering,,249,Technology / Engineering
+184,Biotechnology,,831,Technology / Engineering
+185,Startup Companies,,2344,Art / Photography
+188,Techno-thriller,,2404,Mystery / Thriller / Crime
+191,Thrillers,,196,Mystery / Thriller / Crime
+193,Science Fiction,,4,Science Fiction
+194,Action & Adventure,,52,Adventure
+195,Technological Thrillers,,2405,Mystery / Thriller / Crime
+198,Legal Stories,,467,Law
+201,Biology,,829,Science & Mathematics
+202,Literature,,23,Fiction
+205,Lawyers,,464,Law
+206,Mutation (biology),,1880,Science & Mathematics
+207,Suspense Fiction,,49,Fiction
+208,Fiction Technological,,417,Fiction
+209,Fiction Thrillers,,56,Fiction
+210,Fiction Thrillers General,,31,Fiction
+211,Fiction Suspense,,44,Fiction
+213,American Suspense Fiction,,709,Fiction
+214,Fiction Medical,,412,Fiction
+215,Fiction Thrillers Technological,,418,Fiction
+216,Artists' Illustrated Books,,755,Art / Photography
+217,American Gay Poetry,,704,Poetry
+224,Fiction - General,,239,Fiction
+226,Fiction Family Life,,90,Fiction
+227,Washington (state) Fiction,,2565,Fiction
+231,Novel,,1921,Fiction
+232,Magic Realism,,1755,Fantasy
+233,Latinamerican Literature,,1691,Fiction
+235,Novela,,18,Fiction
+237,Epic Literature,,232,Fiction
+242,Latin American Fiction,,1690,Fiction
+243,Spanish Fiction,,574,Fiction
+247,Colombian Fiction,,1000,Fiction
+249,Magic Realism (literature),,1756,Fantasy
+254,Macondo (imaginary Place) Fiction,,1746,Fiction
+255,Fiction (fictional Works by One Author),,1319,Fiction
+256,Latin America Fiction,,1689,Fiction
+260,Spanish American Fiction,,2331,Fiction
+264,Romance Literature,,550,Fiction
+269,Epic Poems,,1237,Poetry
+271,Macondo (imaginary Place)--fiction,,1747,Fiction
+278,Moral and Ethical Aspects of Science,,1856,Science & Mathematics
+279,Science and State,,2252,Science & Mathematics
+284,Science,,190,Science & Mathematics
+285,English Fiction,,74,Fiction
+290,History and Criticism,,443,History
+293,Science-fiction Anglaise,,554,Fiction
+294,Science-fiction,,140,Fiction
+303,British and Irish Fiction (fictional Works by One Author),,41,Fiction
+304,Fiction Psychological,,43,Fiction
+305,Fiction Political,,415,Fiction
+313,English Science Fiction,,388,Science Fiction
+314,Psychological Fiction,,2148,Fiction
+315,Political Fiction,,520,Fiction
+318,American Fiction (fictional Works by One Author),,84,Fiction
+331,Realism in Literature,,2178,Fiction
+332,Fiction in English,,118,Fiction
+342,Creation (literary Artistic Etc.),,1074,Art / Photography
+343,Philosophy Modern,,2062,Religion / Philosophy
+344,Fiction Classics,,162,Fiction
+345,Contemporary Fiction,,1051,Fiction
+355,Laws,,1695,Law
+366,Father-daughter Relationship,,1305,Romance
+369,Fiction Legal,,410,Fiction
+370,Fathers and Daughters Fiction,,237,Fiction
+371,Southern States Fiction,,572,Fiction
+372,Lawyers Fiction,,1696,Fiction
+373,African Americans Fiction,,148,Fiction
+379,Fiction Family Life General,,91,Fiction
+384,American Fiction,,60,Fiction
+386,Fictional Works [publication Type],,244,Fiction
+388,Children of Minorities,,937,Children’s / Juvenile
+389,Children with Social Disabilities,,938,Children’s / Juvenile
+400,Socially Handicapped Children,,2316,Children’s / Juvenile
+403,Children of Minoirities,,936,Children’s / Juvenile
+407,Poor Children,,524,Children’s / Juvenile
+409,Minority Group Children,,1846,Children’s / Juvenile
+419,Children with Social Disabilities Education,,939,Children’s / Juvenile
+425,Horror,,1522,Horror
+426,Horror Fiction,,448,Fiction
+432,Heart Arrhythmia,,1487,Art / Photography
+437,Fiction Horror,,409,Fiction
+447,Humor (fiction),,449,Fiction
+448,Los Angeles (calif.) Fiction,,125,Fiction
+449,Authors Fiction,,206,Fiction
+450,Fiction Biographical,,406,Fiction
+451,Man-woman Relationships,,178,Romance
+452,Man-woman Relationships in Fiction,,1760,Fiction
+453,Alcoholics in Fiction,,685,Fiction
+454,Fiction Women,,419,Fiction
+456,Handbooks Vade-mecums,,1478,Technology / Engineering
+461,Handbooks & Manuals,,1476,Technology / Engineering
+466,Handbooks Vade-mecums Etc,,1479,Technology / Engineering
+470,Handbooks Vade-mecums Etc.,,1480,Technology / Engineering
+471,Juvenile Literature,,124,Fiction
+475,History,,13,History
+476,Fiction Historical General,,35,Fiction
+477,North Carolina Fiction,,1918,Fiction
+478,Mexico Fiction,,485,Fiction
+484,Spy and Adventure Novels,,2342,Fiction
+487,Global Warming,,1439,Military / War
+489,Technology,,590,Technology / Engineering
+491,Earth Sciences,,1168,Science & Mathematics
+494,Nyt:combined-print-and-e-book-fiction=2015-08-30,,1935,Fiction
+495,Literature and Fiction Mystery and Suspense,,1728,Fiction
+558,Families in Fiction,,1287,Fiction
+559,Family in Fiction,,1292,Fiction
+560,Romance Ingles,,549,Romance
+562,Religion,,540,Religion / Philosophy
+564,England Fiction,,73,Fiction
+567,Fiction Erotica General,,1320,Fiction
+568,Romance,,81,Romance
+569,"Historical"",NULL,1505,
+570,Man-woman Relationships Fiction""",,478,Fiction
+571,Charity Schools Fiction,,917,Fiction
+572,Married People Fiction,,479,Fiction
+574,"Fiction"",NULL,1334,Fiction
+575,Country Homes Fiction""",,1069,Fiction
+576,Orphans Fiction,,508,Fiction
+577,Young Women Fiction,,618,Fiction
+578,Married Men Fiction,,1781,Fiction
+579,Mentally Ill Women Fiction,,1807,Fiction
+580,Family Secrets Fiction,,1296,Fiction
+581,Manners and Customs Fiction,,1768,Fiction
+582,Upper Class Fiction,,2522,Fiction
+583,Gothic Fiction,,1444,Fiction
+584,Governesses Fiction,,1448,Fiction
+586,Classic Literature,,111,Fiction
+587,England in Fiction,,1213,Fiction
+590,Love Stories,,176,Romance
+602,Love Fiction,,266,Fiction
+603,Literature and Fiction (general),,263,Fiction
+604,Literature and Fiction Women Authors,,1729,Fiction
+605,English Literature Outlines Syllabi Etc.,,387,Fiction
+606,English Literature History and Criticism,,1218,Fiction
+607,Comics & Graphic Novels General,,1009,Fiction
+608,Great Britain Social Life and Customs Fiction,,436,Fiction
+612,Cartoons and Comics,,348,Art / Photography
+613,Governesses in Literature,,1449,Fiction
+614,Japanese Fiction,,1620,Fiction
+618,Governesses--england--fiction,,1450,Fiction
+633,English Drama,,384,Plays / Drama
+634,Drama,,72,Plays / Drama
+639,France Fiction,,245,Fiction
+640,Fiction Media Tie-in,,119,Fiction
+643,Characters and Characteristics in Literature,,916,Fiction
+644,Women Detectives,,305,Mystery / Thriller / Crime
+646,Fiction Mystery & Detective General,,30,Fiction
+647,Next Thursday (fictitious Character) Fiction,,1910,Fiction
+648,Mystery Fiction,,131,Fiction
+650,Fiction Mystery & Detective Women Sleuths,,165,Fiction
+652,Art D'écrire,,747,Art / Photography
+654,Imaginary Voyages,,1557,Young Adult
+656,American Fantasy Fiction,,68,Fantasy
+657,Fiction Science Fiction Space Opera,,241,Science Fiction
+658,Fiction Fantasy Collections & Anthologies,,408,Fantasy
+659,Voyages Imaginary,,2555,Young Adult
+660,Science Fiction Fantasy Horror,,139,Fantasy
+663,Information Technology,,1579,Technology / Engineering
+665,Dramatic Works,,1151,Plays / Drama
+666,Plays,,518,Plays / Drama
+667,Drama in English,,1150,Plays / Drama
+669,British and Irish Drama (dramatic Works by One Author),,860,Plays / Drama
+670,Power (social Sciences) in Literature,,2108,Fiction
+691,Biography & Autobiography,,152,Biography / Memoir
+692,Biography Autobiography,,828,Biography / Memoir
+695,Biography & Autobiography General,,827,Biography / Memoir
+708,Handbooks Manuals Etc,,1477,Technology / Engineering
+717,New Business Enterprises--handbooks Manuals Etc,,1900,Technology / Engineering
+718,Entrepreneurship--handbooks Manuals Etc,,1230,Technology / Engineering
+728,Art Exhibitions,,750,Art / Photography
+729,Suspense & Thriller,,588,Mystery / Thriller / Crime
+730,Spiritual Fiction,,2339,Fiction
+737,Mystery & Suspense,,1882,Mystery / Thriller / Crime
+740,Last Supper in Art,,1688,Art / Photography
+742,Adventure Fiction,,83,Fiction
+744,International Thriller,,1591,Mystery / Thriller / Crime
+746,Crimes Against Art Museum Curators,,1076,Mystery / Thriller / Crime
+747,Art Appreciation,,332,Art / Photography
+748,Historical Mystery & Detective Fiction,,1504,Fiction
+749,Religious Fiction,,2204,Fiction
+750,Mystery,,182,Mystery / Thriller / Crime
+752,Religious Articles,,2199,Art / Photography
+753,Crimes Against,,367,Mystery / Thriller / Crime
+756,Art Museum Curators,,752,Art / Photography
+766,Detective and Mystery Stories,,88,Mystery / Thriller / Crime
+768,Fictional Works,,93,Fiction
+769,Leonardo Da Vinci 1452-1519 Fiction,,1705,Fiction
+770,Paris (france) Fiction,,184,Fiction
+771,Langdon Robert (fictitious Character) Fiction,,260,Fiction
+781,Ryan Bingham (fictitious Character),,2232,Young Adult
+791,Modern Literature,,491,Fiction
+793,Canadian Literature,,891,Fiction
+795,Fiction Short Stories (single Author),,92,Fiction
+796,United States Social Life and Customs Fiction,,2506,Fiction
+797,18.07 English Literature Outside Europe and the Usa,,624,Fiction
+798,Canadian Fiction,,890,Fiction
+803,Intelligence Officers-fiction,,1587,Fiction
+804,Terrorism-prevention-fiction,,2419,Fiction
+805,Fiction Thrillers Espionage,,77,Fiction
+808,World War 1939-1945,,144,Military / War
+810,World War 1939-1945 Fiction,,202,Fiction
+811,Russia (federation) Fiction,,2231,Fiction
+812,Fiction Espionage,,407,Fiction
+813,Soviet Union Fiction,,2325,Fiction
+814,World War 1939-1945-underground Movements-france-fiction,,2619,Fiction
+815,War Stories,,299,Military / War
+816,Historical Fiction,,36,Fiction
+822,Nyt:trade_fiction_paperback=2009-02-28,,1956,Fiction
+823,World War (1939-1945),,2611,Military / War
+832,Fiction Historical,,163,Fiction
+833,Jews Fiction,,1630,Fiction
+834,Women Journalists Fiction,,2598,Fiction
+837,French Fiction,,246,Fiction
+838,Jews--france--fiction,,1631,Fiction
+839,World War 1939-1945--anniversaries Etc,,2616,Military / War
+840,World War 1939-1945--france--anniversaries Etc--fiction,,2618,Fiction
+841,Americans--france--fiction,,713,Fiction
+842,Women Authors--fiction,,2593,Fiction
+843,Family Secrets--fiction,,1297,Fiction
+848,Nyt:hardcover-fiction=2009-05-03,,1944,Fiction
+849,Colorado Fiction,,1001,Fiction
+850,Artificial Intelligence,,333,Art / Photography
+851,Abandoned Children,,641,Children’s / Juvenile
+854,Abandoned Children -- New England -- Fiction,,642,Fiction
+855,Forgiveness -- Fiction,,1366,Fiction
+856,New England -- Fiction,,1903,Fiction
+859,New England Fiction,,1904,Fiction
+860,New Hampshire Fiction,,1905,Fiction
+865,Cooks Biography,,1057,Biography / Memoir
+867,Women United States Biography,,2603,Biography / Memoir
+869,Nyt:paperback-nonfiction=2009-07-19,,1954,Fiction
+870,Africa Fiction,,664,Fiction
+871,Organized Crime,,276,Mystery / Thriller / Crime
+873,Organized Crime in Fiction,,507,Fiction
+874,Clergy in Fiction,,985,Fiction
+875,Criminals in Fiction,,368,Fiction
+876,Italian American Families in Fiction,,1615,Fiction
+880,Mafia in Fiction,,1751,Fiction
+881,Clergy Fiction,,984,Fiction
+882,New York (n.y.) Fiction,,132,Fiction
+884,Love,,175,Romance
+890,African American Detectives,,319,Mystery / Thriller / Crime
+891,Thriller,,592,Mystery / Thriller / Crime
+892,Washington (d.c.) Fiction,,201,Fiction
+893,Private Investigators Fiction,,136,Fiction
+894,Strange Derek (fictitious Character) Fiction,,582,Fiction
+895,Quinn Terry (fictitious Character) Fiction,,533,Fiction
+897,Mystery and Detective,,1883,Mystery / Thriller / Crime
+902,Fiction Mystery & Detective Hard-boiled,,413,Fiction
+905,Hugo Award Winner,,95,Military / War
+906,Award:hugo_award=1971,,789,Military / War
+907,Award:hugo_award=novel,,106,Fiction
+908,Ringworld (imaginary Place) Fiction,,543,Fiction
+910,Award:nebula_award=novel,,207,Fiction
+912,Space Warfare,,289,Science Fiction
+918,Discipline of Children,,1135,Children’s / Juvenile
+919,Award:hugo_award=1972,,790,Military / War
+920,Riverworld (imaginary Place) Fiction,,187,Fiction
+921,Fictionin English,,1335,Fiction
+922,Voyages and Travels,,200,Young Adult
+924,Thirty-first Century in Fiction,,2436,Fiction
+925,Outer Space in Fiction,,2000,Science Fiction
+926,Human-alien Encounters in Fiction,,1531,Science Fiction
+929,Human-alien Encounters,,123,Science Fiction
+930,World War 1914-1918,,2613,Military / War
+931,Psychological Aspects of World War 1914-1918,,2147,Military / War
+937,Sisters Fiction,,566,Fiction
+938,Wisconsin Fiction,,2591,Fiction
+948,Married Women in Fiction,,1785,Fiction
+950,Parkinson's Disease in Fiction,,2027,Fiction
+951,Middle West in Fiction,,1827,Fiction
+952,Parent and Adult Child in Fiction,,2020,Fiction
+953,National Book Award Winner,,1888,Military / War
+954,Award:national_book_award=2001,,793,Military / War
+955,Award:national_book_award=fiction,,794,Fiction
+956,Nyt:trade_fiction_paperback=2010-08-29,,1957,Fiction
+958,Married Women -- Fiction,,1784,Fiction
+959,Parkinson's Disease -- Patients -- Fiction,,2026,Fiction
+960,Parent and Adult Child -- Fiction,,2019,Fiction
+961,Middle West -- Fiction,,1825,Fiction
+964,Middle West Fiction,,1826,Fiction
+974,Crimen Organizado,,1075,Mystery / Thriller / Crime
+975,Novela Policíaca,,1926,Fiction
+980,Vermont Fiction,,2538,Fiction
+981,Midwives Fiction,,1831,Fiction
+982,Comics & Graphic Novels Nonfiction Biography & Memoir,,1011,Fiction
+983,Iran Biography,,1602,Biography / Memoir
+984,Girls Biography,,1436,Biography / Memoir
+985,Authors Biography,,777,Biography / Memoir
+986,Comics & Graphic Novels Nonfiction General,,359,Fiction
+987,Women Biography,,612,Biography / Memoir
+989,Teens - Biography,,2414,Biography / Memoir
+990,Teens - Life & Relationships,,2415,Romance
+991,Graphic Novels & Comic Books,,1457,Fiction
+992,Women's Biography,,2604,Biography / Memoir
+993,Peoples & Cultures - Biography,,2041,Biography / Memoir
+994,World Literature,,613,Fiction
+995,Comics & Graphic Novels,,1006,Fiction
+1002,Love Stories English,,1744,Romance
+1003,Woodhouse Emma (fictitious Character) Fiction,,2607,Fiction
+1005,Fiction Humorous,,1323,Fiction
+1006,Fiction Romance General,,416,Fiction
+1008,Romance Fiction,,2226,Fiction
+1009,Fiction Literary,,411,Fiction
+1010,Humorous Fiction,,1538,Fiction
+1011,English Literature History and Criticism 19th Century,,1219,Fiction
+1013,Courtship,,1072,Law
+1014,England -- Fiction,,1212,Fiction
+1015,Young Women -- Fiction,,2625,Fiction
+1016,Fathers and Daughters -- Fiction,,1306,Fiction
+1017,Mate Selection -- Fiction,,1791,Fiction
+1018,Female Friendship -- Fiction,,1310,Fiction
+1020,English Language Juvenile Literature,,230,Fiction
+1027,Young Women--fiction,,2627,Fiction
+1028,Fathers and Daughters--fiction,,1307,Fiction
+1029,Female Friendship--fiction,,404,Fiction
+1033,Mate Selection--fiction,,1792,Fiction
+1034,Young Women--england--fiction,,2626,Fiction
+1036,Historical,,442,History
+1038,English & College Success -> English -> Fiction,,1215,Fiction
+1046,English Love Stories,,1220,Romance
+1048,English Romance Fiction,,1222,Fiction
+1050,Dragons,,71,Fantasy
+1051,Magic,,21,Fantasy
+1053,Young Adult Fiction,,51,Fiction
+1054,Dragons -- Fiction,,1148,Fantasy
+1057,Dragones,,379,Fantasy
+1060,Novela Fantástica Estadounidense,,1923,Fiction
+1062,Novela Juvenil,,183,Fiction
+1063,Novelas Juvenil,,1929,Fiction
+1069,Children's Playhouses,,949,Children’s / Juvenile
+1075,Serial Murders,,2274,Mystery / Thriller / Crime
+1076,Serial Murders Fiction,,560,Fiction
+1079,Science Fiction & Fantasy,,285,Fantasy
+1080,Midkemia (imaginary Place) Fiction,,270,Fiction
+1081,Krondor (mikdemia: Imaginary Place) Fiction,,460,Fiction
+1083,Magicians,,268,Fantasy
+1085,Murder,,98,Mystery / Thriller / Crime
+1088,Interplanetary Voyages,,1592,Young Adult
+1089,Space Colonies,,2327,Science Fiction
+1092,Religion Historians,,2196,Religion / Philosophy
+1097,Religion Historians -- United States -- Interviews,,2197,Religion / Philosophy
+1098,Historiens De La Religion,,1506,Religion / Philosophy
+1104,Social Science,,567,Science & Mathematics
+1114,Noetic Science,,1913,Science & Mathematics
+1116,Action and Adventure Fiction,,145,Fiction
+1117,Detective and Mystery Fiction,,375,Fiction
+1119,Cryptographers in Fiction,,1089,Fiction
+1120,Freemasonry in Fiction,,1380,Fiction
+1135,Nyt:hardcover-fiction=2009-10-04,,1945,Fiction
+1138,Police in Fiction,,2091,Fiction
+1142,Drug Traffic in Fiction,,1156,Fiction
+1143,Fiction Mystery & Detective Police Procedural,,414,Fiction
+1144,Harpur Colin (fictitious Character) Fiction,,1483,Fiction
+1145,Iles Desmond (fictitious Character) Fiction,,1549,Fiction
+1146,London (england) Fiction,,264,Fiction
+1148,Murder Massachusetts,,1871,Mystery / Thriller / Crime
+1152,Woprld Politics,,2608,Politics / Government
+1153,English Poetry,,1221,Poetry
+1155,Marlowe Philip (fictitious Character) Fiction,,1779,Fiction
+1156,California Fiction,,108,Fiction
+1157,Mystery and Detective Stories,,496,Mystery / Thriller / Crime
+1158,Mystery & Detective,,1881,Mystery / Thriller / Crime
+1170,Indians of North America Fiction,,1570,Fiction
+1171,Islands Fiction,,1612,Fiction
+1172,Survival Fiction,,586,Fiction
+1173,Indians of Mexico Fiction,,1569,Fiction
+1176,Human-animal Relationships,,1532,Romance
+1183,Marine Animals Fiction,,1777,Fiction
+1185,Language Arts - General,,1685,Art / Photography
+1186,Juvenile Nonfiction,,1652,Fiction
+1187,Children: Grades 4-6,,354,Children’s / Juvenile
+1191,Award:newbery_award,,795,Military / War
+1203,Political Aspects,,2093,Politics / Government
+1218,Intelligence Officers in Fiction,,1586,Fiction
+1220,Journalists Fiction,,1635,Fiction
+1221,Fiction Science Fiction Hard Science Fiction,,240,Science Fiction
+1226,Japanese Psychological Fiction,,1621,Fiction
+1227,Musicians Fiction,,1876,Fiction
+1228,Tokyo (japan) Fiction,,593,Fiction
+1230,Novela Psicología,,1927,Fiction
+1233,Women Private Investigators in Fiction,,2600,Fiction
+1236,Business Intelligence in Fiction,,874,Fiction
+1244,Frevisse Sister (fictitious Character) Fiction,,1389,Fiction
+1245,Great Britain Fiction,,435,Fiction
+1246,Nuns Fiction,,1932,Fiction
+1247,Political Theology,,2097,Politics / Government
+1249,Children and Adults,,935,Children’s / Juvenile
+1254,Children,,110,Children’s / Juvenile
+1260,Novela Fantástica,,99,Fiction
+1261,Novela Fantástica Inglesa,,274,Fiction
+1267,Artic Regions,,753,Art / Photography
+1268,Belacqua Lyra (fictitious Character) -- Juvenile Fiction,,816,Fiction
+1269,Missing Persons -- Experiments -- Juvenile Fiction,,1850,Fiction
+1270,Kidnapping -- Juvenile Fiction,,1659,Fiction
+1271,Juvenile Fiction -- Action & Adventure,,1645,Fiction
+1272,Juvenile Fiction -- Fantasy & Magic,,1646,Fantasy
+1273,Juvenile Fiction -- Social Themes -- Self-esteem & Self-reliance,,1647,Fiction
+1276,Missing Persons -- Fiction,,1851,Fiction
+1277,Kidnapping -- Fiction,,1658,Fiction
+1278,Arctic Regions -- Juvenile Fiction,,741,Fiction
+1280,Arctic Regions -- Fiction,,740,Fiction
+1287,Belacqua Lyra (fictitious Character) Fiction,,209,Fiction
+1289,Action & Adventure - General,,313,Adventure
+1290,Science Fiction Fantasy & Magic,,286,Fantasy
+1291,Children's 12-up - Fiction - Fantasy,,943,Fantasy
+1292,Children's Books - Young Adult Fiction,,948,Fiction
+1293,Children: Young Adult (gr. 10-12),,941,Children’s / Juvenile
+1294,Children's Books - Young Adult,,947,Children’s / Juvenile
+1295,Children: Young Adult (gr. 7-9),,942,Children’s / Juvenile
+1300,Fantasy - General,,398,Fantasy
+1301,Spanish: Adult Fiction,,575,Fiction
+1302,Teenage Fiction,,2410,Fiction
+1303,Spanish Language Juvenile Literature,,2334,Fiction
+1314,Teachers Fiction,,2401,Fiction
+1315,Children's Stories English,,954,Children’s / Juvenile
+1317,Space and Time,,2326,Science Fiction
+1318,Espace Et Temps,,1247,Science Fiction
+1319,Children's Audio - 9-12,,944,Children’s / Juvenile
+1320,Audio: Juvenile,,772,Children’s / Juvenile
+1323,Juvenile Fiction Science Fiction Fantasy Magic,,1651,Fantasy
+1324,Children: Grades 1-2,,940,Children’s / Juvenile
+1325,Children's Audiobooks,,945,Children’s / Juvenile
+1336,Fantasy Anglaise,,399,Fantasy
+1340,Dwarves,,225,Military / War
+1343,War,,609,Military / War
+1348,Adventure and Adventurers,,204,Adventure
+1349,Fiction - Science Fiction,,1318,Science Fiction
+1350,Fiction - Fantasy,,405,Fantasy
+1352,Fairy Tales & Folklore - General,,1278,Fantasy
+1353,Fairy Tales & Folklore - Single Title,,1279,Fantasy
+1355,Adventure and Adventurers Fiction,,147,Fiction
+1356,Magic Fiction,,1753,Fantasy
+1358,Juvenile Fantasy,,459,Fantasy
+1374,Dune (imaginary Place) Fiction,,64,Fiction
+1376,Nyt:trade-fiction-paperback=2021-11-07,,1963,Fiction
+1377,Award:hugo_award=1966,,788,Military / War
+1382,Corey John (fictitious Character) Fiction,,1058,Fiction
+1383,Terrorists Fiction,,2422,Fiction
+1387,Terrorism Fiction,,2417,Fiction
+1391,Serial Murderers,,2273,Mystery / Thriller / Crime
+1394,Criminals Fiction,,53,Fiction
+1395,Serial Murder Investigation,,559,Mystery / Thriller / Crime
+1397,Autobiographical Fiction,,782,Fiction
+1399,Nonfiction,,66,Fiction
+1400,Italian Americans Fiction,,1617,Fiction
+1407,Ohio Fiction,,504,Fiction
+1408,Children's Secrets,,952,Children’s / Juvenile
+1410,Betrayal,,107,Young Adult
+1411,African American Women--ohio--fiction,,670,Fiction
+1412,African American Women--fiction,,669,Fiction
+1413,City and Town Life--fiction,,977,Fiction
+1423,African American Fiction,,666,Fiction
+1428,Novels,,502,Fiction
+1430,Literary Fiction,,1720,Fiction
+1431,Girls in Fiction,,1437,Fiction
+1432,African Americans in Fiction,,671,Fiction
+1433,Ohio in Fiction,,1970,Fiction
+1435,Afro-americans in Fiction,,673,Fiction
+1437,Nyt:trade-fiction-paperback=2019-08-25,,1961,Fiction
+1445,Martians,,1788,Art / Photography
+1447,Imaginary Wars and Battles in Literature,,1558,Fiction
+1449,Space Vehicles,,2328,Science Fiction
+1450,Earth,,1167,Art / Photography
+1454,Extraterrestrial Beings Fiction,,1275,Fiction
+1455,Outer Space Fiction,,509,Science Fiction
+1459,Fiction Science Fiction Action & Adventure,,76,Science Fiction
+1461,Graphic Novels,,434,Fiction
+1462,Aladdin (legendary Character) Fiction,,684,Fiction
+1463,War Fiction,,2561,Fiction
+1466,Life on Other Planets Fiction,,1714,Fiction
+1467,Fiction War & Military,,243,Fiction
+1468,Imaginary Wars and Battles -- Fiction,,453,Fiction
+1469,Space Warfare -- Fiction,,2329,Science Fiction
+1470,Mars (planet) -- Fiction,,1787,Fiction
+1471,Imaginary Wars and Battles--fiction,,1559,Fiction
+1472,Space Warfare--fiction,,2330,Science Fiction
+1475,Politics and Government,,522,Politics / Government
+1485,Political Freedom & Security,,2094,Politics / Government
+1493,Queens Juvenile Literature,,2163,Fiction
+1500,Mathematics Textbooks,,1797,Science & Mathematics
+1501,Social Sciences,,2313,Science & Mathematics
+1509,Canadian Fantasy Fiction,,347,Fantasy
+1511,Steampunk Fiction,,2351,Fiction
+1512,Fiction Science Fiction Steampunk,,1331,Science Fiction
+1513,Computer Engineering,,362,Technology / Engineering
+1515,Nyt:trade_fiction_paperback=2011-12-31,,1959,Fiction
+1516,Fantasy - Epic,,1299,Fantasy
+1517,Fantasy - Series,,1300,Fantasy
+1518,Seven Kingdoms (imaginary Place) Fiction,,193,Fiction
+1534,High Fantasy,,170,Fantasy
+1535,Epic Fantasy,,390,Fantasy
+1536,Epic Fiction,,231,Fiction
+1537,Fantastic Fiction,,117,Fiction
+1539,Loyalty,,474,Young Adult
+1541,War and Conflict,,2559,Military / War
+1542,Politics,,521,Politics / Government
+1545,Royalty and Nobility,,2227,Young Adult
+1547,Courts and Courtiers,,114,Law
+1558,Ignotus Award Winner,,1548,Military / War
+1559,Locus Award Winner,,1735,Military / War
+1561,Nyt:trade_fiction_paperback=2011-09-10,,1958,Fiction
+1568,Paranormal Fiction,,2017,Fiction
+1573,Murderers,,1873,Mystery / Thriller / Crime
+1577,Outlaws,,2001,Law
+1578,Magico,,1758,Fantasy
+1581,Peace -- Fiction,,2038,Fiction
+1582,Outlaws -- Fiction,,2002,Fiction
+1583,Magic -- Fiction,,1752,Fantasy
+1584,Imaginary Places -- Fiction,,1555,Fiction
+1591,Mathematicians,,1796,Science & Mathematics
+1594,West (u.s.) Fiction,,2575,Fiction
+1595,Photographers Fiction,,2065,Fiction
+1596,Fiction Westerns,,1333,Fiction
+1603,Family & Relationships,,1290,Romance
+1610,Horror Tales American,,1523,Horror
+1611,American Horror Tales,,705,Horror
+1620,Battle of Five Armies,,806,Military / War
+1632,Children's Books,,946,Children’s / Juvenile
+1633,Juvenile Works,,1653,Children’s / Juvenile
+1634,Teen & Young Adult Literature,,2408,Fiction
+1636,Juvenile Fantasy Fiction,,1644,Fantasy
+1638,Magic in Fiction,,1754,Fantasy
+1639,Dragons in Fiction,,1149,Fantasy
+1641,Fantasy in Fiction,,1302,Fantasy
+1642,Middle Earth (imaginary Place),,128,Art / Photography
+1645,Dwarfs,,1160,Military / War
+1646,Middle Earth (imaginary Place) Fiction,,129,Fiction
+1647,Comics & Graphic Novels Fantasy,,1007,Fantasy
+1648,Child and Youth Fiction,,929,Fiction
+1651,Baggins Bilbo (fictitious Character) Fiction,,208,Fiction
+1652,Gandalf (fictitious Character) Fiction,,167,Fiction
+1653,Baggins Frodo (fictitious Character) Fiction,,150,Fiction
+1658,Young Adult Fiction Classics,,2622,Fiction
+1659,Young Adult Fiction Fantasy General,,616,Fantasy
+1660,Young Adult Fiction Media Tie-in,,2623,Fiction
+1663,Novela Inglesa,,501,Fiction
+1667,Magiciens,,1757,Fantasy
+1669,Fiction Fairy Tales Folk Tales Legends & Mythology,,1321,Fantasy
+1670,Fiction Fantasy Dragons & Mythical Creatures,,1322,Fantasy
+1671,Comics & Graphic Novels Fantasy General,,1008,Fantasy
+1672,English Fantasy Literature,,385,Fantasy
+1677,Fairy Tales,,1277,Fantasy
+1691,Spanish: Adult Nonfiction,,576,Fiction
+1693,English Fantastic Fiction,,1216,Fiction
+1700,Frodo Baggins (fictional Character),,1391,Fiction
+1710,Commando Troops in Fiction,,1012,Fiction
+1711,Cuba in Fiction,,1097,Fiction
+1712,Germany in Fiction,,1420,Fiction
+1713,Rogue Warrior (fictitious Character),,546,Military / War
+1714,Special Forces (military Science),,578,Military / War
+1715,Terrorism in Fiction,,2418,Fiction
+1717,United States. Navy,,2510,Military / War
+1718,United States. Navy. Seals,,2512,Military / War
+1719,United States. Navy. Sea Air Land Teams,,2511,Military / War
+1720,Military,,488,Military / War
+1721,Rogue Warrior (fictitious Character) Fiction,,547,Fiction
+1736,89.86 Military Espionage Military Intelligence,,639,Military / War
+1738,United States Politics and Government,,2502,Politics / Government
+1756,Unapproved Aircraft Parts,,2488,Art / Photography
+1765,Philosophical Novels,,2056,Fiction
+1766,Medicine in Literature,,1803,Fiction
+1768,Novelas Francesas,,1928,Fiction
+1773,Algeria Fiction,,687,Fiction
+1775,Continental European Fiction (fictional Works by One Author),,364,Fiction
+1776,Trials (murder),,600,Mystery / Thriller / Crime
+1777,Fictional Works Publication Type,,420,Fiction
+1778,Nobel Prize for Literature Laureate,,1912,Fiction
+1786,Murder in Fiction,,1870,Fiction
+1787,Algeria in Fiction,,688,Fiction
+1791,Comics & Graphic Novels Literary,,1010,Fiction
+1792,Novela Francesa,,1924,Fiction
+1794,French Philosophy,,1386,Religion / Philosophy
+1795,Murder--fiction,,1872,Fiction
+1796,Fiction Subjects,,1332,Fiction
+1797,Peoples & Cultures - Fiction,,2042,Fiction
+1804,Chicago (ill.) Fiction,,352,Fiction
+1805,Mexican Americans Fiction,,482,Fiction
+1806,Illinois Fiction,,1550,Fiction
+1808,Hispanic Americans--illinois--chicago--fiction,,1500,Fiction
+1809,Girls--illinois--chicago--fiction,,1438,Fiction
+1817,Photography,,2066,Art / Photography
+1818,Photography Handbooks Manuals Etc.,,2067,Technology / Engineering
+1822,Novela Hogareña,,1925,Fiction
+1825,18.06 Anglo-american Literature,,623,Fiction
+1826,True Crime,,2476,Mystery / Thriller / Crime
+1832,Savannah (ga.) History,,2248,History
+1833,Murder Georgia,,1869,Mystery / Thriller / Crime
+1835,Lgbtq Mystery,,1712,Mystery / Thriller / Crime
+1836,Lambda Literary Awards,,462,Military / War
+1837,Lambda Literary Award Winner,,461,Military / War
+1841,Ferro-grumley Award for Literary Excellence (men) Winner,,1313,Military / War
+1842,Lgbtq True Crime,,1713,Mystery / Thriller / Crime
+1844,World War (1939-1945) Fast (ocolc)fst01180924,,2612,Military / War
+1847,Fiction Satire,,1327,Fiction
+1848,Literature and Fiction Historical Fiction,,1727,Fiction
+1851,American War Stories,,711,Military / War
+1852,Aerial Military Operations,,660,Military / War
+1854,United States. Army Air Forces,,2508,Military / War
+1855,World War 1939-1945--aerial Operations American,,2614,Military / War
+1856,World War 1939-1945--aerial Operations American--fiction,,2615,Fiction
+1857,Bombardiers--fiction,,844,Fiction
+1858,World War 1939-1945--fiction,,2617,Fiction
+1871,Ireland Biography,,1605,Biography / Memoir
+1872,Mccourt Frank 1931-2009,,1799,Law
+1873,Autobiography and Memoir,,783,Biography / Memoir
+1874,Angela's Ashes (mccourt Frank),,723,Law
+1875,Mccourt Frank,,1798,Law
+1884,Nyt:combined-print-and-e-book-nonfiction=2013-04-21,,1937,Fiction
+1888,Arkansas Fiction,,743,Fiction
+1889,Swagger Bob Lee (fictitious Character) Fiction,,2383,Fiction
+1890,Veterans Fiction,,2542,Fiction
+1891,Korean War 1950-1953 Fiction,,1673,Fiction
+1893,Korean War 1950-1953,,1672,Military / War
+1894,Korea Fiction,,1671,Fiction
+1897,Organic Chemistry,,1988,Science & Mathematics
+1900,Chemistry - Organic,,919,Science & Mathematics
+1903,Chemistry Organic,,921,Science & Mathematics
+1904,Chemistry Problems Exercises Etc.,,925,Science & Mathematics
+1905,Chemistry Organic Problems Exercises Etc.,,922,Science & Mathematics
+1906,Chemistry Organic--textbooks,,923,Science & Mathematics
+1919,Education - Social & Political Aspects,,1180,Politics / Government
+1922,History & Research,,1511,History
+1923,Relationships,,2193,Romance
+1926,Research & History,,2210,History
+1929,California History,,885,History
+1931,Nova Scotia Fiction,,1920,Fiction
+1932,Family -- Nova Scotia -- Cape Breton Island -- Fiction,,1289,Fiction
+1933,Sisters -- Nova Scotia -- Cape Breton Island -- Fiction,,2295,Fiction
+1935,Ferro-grumley Award for Lesbian Fiction Finalist,,1312,Fiction
+1938,Lgbtq Biography and Memoir,,1711,Biography / Memoir
+1939,Collection:judy_grahn_award=winner,,992,Military / War
+1989,Siblings Fiction,,562,Fiction
+1990,Pirates Fiction,,2082,Fiction
+1991,Family Fiction,,1291,Fiction
+1999,France -- History -- 19th Century -- Fiction,,1373,Fiction
+2000,France in Fiction,,1375,Fiction
+2001,Adventure and Adventurers in Fiction,,658,Fiction
+2002,Pirates in Fiction,,2083,Fiction
+2004,Revenge in Fiction,,2213,Fiction
+2007,False Arrest in Fiction,,1283,Fiction
+2008,Sailors in Fiction,,2235,Fiction
+2009,French Literature,,1384,Fiction
+2011,French Literature Study and Teaching,,1385,Fiction
+2013,France History 1799-1914 Fiction,,1374,Fiction
+2015,Novela Histórica,,500,Fiction
+2017,Fiction Romance Historical General,,1326,Fiction
+2018,Chinese Fiction,,356,Fiction
+2020,Judeo-arabic Literature,,1637,Fiction
+2021,Historical - General,,1503,History
+2031,Riftwar Saga,,2214,Military / War
+2033,Pug (fictitious Character) Fiction,,2154,Fiction
+2036,Nyt:hardcover-fiction=2008-10-05,,1943,Fiction
+2037,Award:hugo_award=2015,,792,Military / War
+2038,Nyt:trade-fiction-paperback=2020-09-27,,1962,Fiction
+2040,Fiction Science Fiction Alien Contact,,1328,Science Fiction
+2043,Chinese Science Fiction,,215,Science Fiction
+2044,Hard Science Fiction,,1482,Science Fiction
+2045,Alien Contact,,689,Science Fiction
+2048,Fantasy Games,,236,Fantasy
+2049,Dungeons & Dragons 3e (pen-&-paper-rpg),,1158,Fantasy
+2051,Dungeons & Dragons 4e (pen-&-paper-rpg),,380,Fantasy
+2052,Roleplaying Game,,2221,Plays / Drama
+2053,Dungeons & Dragons 5e (pen-&-paper-rpg),,224,Fantasy
+2055,Dungeons and Dragons (game),,1159,Fantasy
+2057,Dungeons & Dragons,,1157,Fantasy
+2077,American Literature Asian American Authors,,706,Fiction
+2090,Portrait Photography,,2104,Art / Photography
+2137,Military Education,,1839,Military / War
+2145,Aliens,,691,Science Fiction
+2146,Military Art and Science,,489,Military / War
+2149,Award:hugo_award=1986,,791,Military / War
+2150,War Games,,2562,Military / War
+2151,Children's Stories American,,953,Children’s / Juvenile
+2153,Wiggin Ender (fictitious Character) Fiction,,2580,Fiction
+2154,Battle School (imaginary Place) Fiction,,807,Fiction
+2155,Brothers and Sisters Fiction,,862,Fiction
+2156,Science-fiction-literatur,,2255,Fiction
+2161,Government Policy,,1451,Politics / Government
+2162,Alien Detention Centers,,690,Science Fiction
+2180,Economic History,,1174,History
+2207,Hollywood (los Angeles Calif.) Fiction,,1517,Fiction
+2232,American Psychological Fiction,,707,Fiction
+2233,American Detective and Mystery Stories,,702,Mystery / Thriller / Crime
+2239,Nyt:combined-print-and-e-book-fiction=2018-09-16,,1936,Fiction
+2240,Spiritual Warfare,,580,Military / War
+2246,Nyt:hardcover-nonfiction=2009-04-19,,1946,Fiction
+2248,Actors Biography,,649,Biography / Memoir
+2264,Crimes Against Physicists,,1077,Mystery / Thriller / Crime
+2278,Novela De Suspense,,1922,Fiction
+2281,Vatican City Fiction,,2526,Fiction
+2291,American Drama,,703,Plays / Drama
+2300,Cs.grphc_arts_cmm_dsg.wb_dsg_flsh_dream_html,,1095,Art / Photography
+2303,Object-oriented Programming (computer Science),,1965,Science & Mathematics
+2304,Application Software Development,,735,Military / War
+2307,Young Adult Fiction Romance General,,2624,Fiction
+2309,Young Adult Fiction Action & Adventure General,,2621,Fiction
+2312,Princes Fiction,,527,Fiction
+2313,Courts and Courtiers Fiction,,219,Fiction
+2318,Science Experiments,,2253,Science & Mathematics
+2320,Cuban Americans Fiction,,1099,Fiction
+2321,Miami (fla.) Fiction,,1817,Fiction
+2332,Nyt:combined-print-and-e-book-fiction=2011-02-13,,1934,Fiction
+2334,Fiction Romance Historical,,1325,Fiction
+2338,Artistas,,754,Art / Photography
+2339,Nyt:e-book_fiction=2011-03-12,,1938,Fiction
+2357,United States History Sources,,2500,History
+2359,United States History Textbooks,,2501,History
+2361,Indians of North America History,,1571,History
+2362,Indians of North America Juvenile Literature,,1573,Fiction
+2363,Thanksgiving Day Juvenile Literature,,2427,Fiction
+2364,United States History,,2498,History
+2365,United States History Juvenile Literature,,2499,Fiction
+2366,History--textbooks,,1514,History
+2382,British Fiction,,861,Fiction
+2387,Literature and Fiction,,1726,Fiction
+2390,Robbers and Outlaws,,2216,Law
+2398,Ya,,203,Young Adult
+2399,Young Adult,,614,Young Adult
+2404,Street Children,,2361,Children’s / Juvenile
+2407,Orphans -- Juvenile Drama,,1994,Children’s / Juvenile
+2408,Children's Plays English,,951,Children’s / Juvenile
+2409,London (england) -- Social Conditions -- 19th Century -- Juvenile Drama,,1738,Children’s / Juvenile
+2412,Kidnapping Victims--fiction,,1661,Fiction
+2413,Criminals--fiction,,1080,Fiction
+2414,Orphans--fiction,,1995,Fiction
+2415,Boys--fiction,,850,Fiction
+2417,Crime Fiction,,366,Fiction
+2418,Robbers and Outlaws Fiction,,2217,Fiction
+2420,Literature British Isles,,1730,Fiction
+2421,London (england) History Fiction,,1740,Fiction
+2422,Children's Plays,,950,Children’s / Juvenile
+2427,Kohler Hermann (fictitious Character) Fiction,,1670,Fiction
+2428,Saint-cyr Jean-louis (fictitious Character) Fiction,,2236,Fiction
+2431,Philosophy,,2057,Religion / Philosophy
+2432,Military Art and Science Early Works to 1800,,1836,Military / War
+2434,Military Art and Science History,,1837,History
+2444,Art Et Science Militaire,,748,Science & Mathematics
+2449,Warfare & Defence,,2564,Military / War
+2450,Military Science,,1842,Military / War
+2453,Bg-history - Bg-war Military Transport,,821,History
+2454,History Military Strategy,,1513,History
+2455,Military - General,,1833,Military / War
+2463,Military History - Ancient,,1841,History
+2464,History - Military War,,1508,History
+2467,Politics & Government,,2098,Politics / Government
+2468,Social History,,2308,History
+2469,Literature: Classics,,1731,Fiction
+2472,History Military General,,1512,History
+2481,War History,,2563,History
+2484,Art Et Science Militaires,,749,Science & Mathematics
+2487,Technology & Engineering,,2406,Technology / Engineering
+2492,Management Science,,1765,Science & Mathematics
+2494,Military Art and Science--early Works to 1800,,1838,Military / War
+2497,Chinese History,,957,History
+2498,Ancient & Medieval Military History,,721,History
+2499,Strategy & Weapons of War,,2360,Military / War
+2500,Asian Philosophy,,760,Religion / Philosophy
+2501,Military and Warfare,,1834,Military / War
+2502,Philosophy and Ethics,,2058,Religion / Philosophy
+2503,Philosophy Asian,,2059,Religion / Philosophy
+2504,Political Science History,,2095,History
+2505,World History,,2610,History
+2506,Philosophy Chinese,,2060,Religion / Philosophy
+2507,Military Art and Science -- Early Works to 1800,,1835,Military / War
+2508,War -- Early Works to 1800,,2557,Military / War
+2509,War and Society,,2560,Military / War
+2512,History -- Asia -- China,,1509,History
+2513,History -- Military -- Strategy,,1510,History
+2514,Literature - Lit Classics Trd Pb,,1725,Fiction
+2515,Theory of Warfare & Military Science,,2431,Military / War
+2518,Art Militaire,,751,Art / Photography
+2522,Military History,,1840,History
+2523,War (philosophy),,2558,Military / War
+2526,Philosophy Eastern,,2061,Religion / Philosophy
+2527,Political Science History & Theory,,2096,History
+2533,Spirituality - General,,2340,Religion / Philosophy
+2534,Philosophy Taoist,,2063,Religion / Philosophy
+2536,London (england) History,,1739,History
+2537,Great Britain History Stuarts 1603-1714,,1458,History
+2540,West Bank History,,2576,History
+2553,Family Relationships,,1294,Romance
+2555,Families -- Fiction.,,1286,Fiction
+2561,Afghanistan Fiction,,663,Fiction
+2562,Modern & Contemporary Fiction (post C 1945),,1853,Fiction
+2565,Nyt:trade-fiction-paperback=2008-12-14,,1960,Fiction
+2569,United States Biography,,2492,Biography / Memoir
+2571,Court and Courtiers,,1071,Law
+2574,Fantasy & Magic,,1301,Fantasy
+2575,Love & Romance,,1743,Romance
+2576,Cour Et Courtisans,,1070,Law
+2585,Nyt:trade-fiction-paperback=2024-06-02,,1964,Fiction
+2586,Kings Queens Rulers Etc. Fiction,,259,Fiction
+2587,Court,,218,Law
+2589,Identity Fiction,,451,Fiction
+2591,Royalty,,551,Young Adult
+2596,Swords,,2387,Fantasy
+2598,Juvenile Fiction Love & Romance,,1650,Fiction
+2599,Juvenile Fiction Action & Adventure General,,1648,Fiction
+2600,Juvenile Fiction Fantasy & Magic,,1649,Fantasy
+2601,Female Assassins in Fiction,,403,Fiction
+2602,Young Adult Fiction Fantasy Dark Fantasy,,615,Fantasy
+2609,Robbery in Fiction,,2219,Fiction
+2610,Dortmunder John (fictitious Character) Fiction,,1145,Fiction
+2611,New York (state) Fiction,,1907,Fiction
+2618,Computer Technology,,1032,Technology / Engineering
+2626,Law and Legislation,,1694,Law
+2629,Teacher-student Relationships,,2400,Romance
+2614,Active Server Pages,,314,Technology / Engineering
+2615,Intranets (computer Networks),,1594,Technology / Engineering
+2616,Computer Programs,,1029,Technology / Engineering
+2617,Web Servers,,2570,Technology / Engineering
+2619,Computer Programming,,1028,Technology / Engineering
+2322,Microsoft Visual Basic,,486,Technology / Engineering
+2323,Microsoft Win32,,1821,Technology / Engineering
+2324,Microsoft Windows (computer File),,1823,Technology / Engineering
+2325,Microsoft Visual Basic (computer Program),,487,Technology / Engineering
+2326,Microsoft Win32 (computer Program),,1822,Technology / Engineering
+2327,Visual Basic,,607,Technology / Engineering
+2302,Php (computer Program Language),,2068,Technology / Engineering
+2305,Web Sites Design,,2571,Technology / Engineering
+2292,Web Sites,,300,Technology / Engineering
+2293,Design,,221,Technology / Engineering
+2294,Cascading Style Sheets,,900,Technology / Engineering
+2295,Html,,1527,Technology / Engineering
+2296,Site Design,,2296,Technology / Engineering
+2297,Page Design,,2009,Technology / Engineering
+2065,Management Information Systems,,1764,Technology / Engineering
+2066,Assembler Language (computer Program Language),,767,Technology / Engineering
+2067,Ibm Personal Computer,,1545,Technology / Engineering
+2068,Intel 8086 (microprocessor),,1584,Technology / Engineering
+2069,Intel 8088 (microprocessor),,1585,Technology / Engineering
+2070,Programming,,2136,Technology / Engineering
+2071,Assembly Languages (electronic Computers),,768,Technology / Engineering
+673,C++ (computer Program Language),,881,Technology / Engineering
+674,C++ 3.0.,,882,Technology / Engineering
+675,C++,,880,Technology / Engineering
+676,Linguagem De Programacao (outras),,1717,Technology / Engineering
+677,C Plus Plus (computer Program Language),,878,Technology / Engineering
+678,C# (computer Program Language),,879,Technology / Engineering
+679,Computers and It,,1033,Technology / Engineering
+671,Ada (computer Program Language),,650,Technology / Engineering
+548,Windows (computer Programs),,2587,Technology / Engineering
+44,C (computer Program Language),,346,Technology / Engineering
+45,Microsoft Quickc,,1819,Technology / Engineering
+50,Java (computer Program Language),,1622,Technology / Engineering
+51,Microsoft Visual J++,,1820,Technology / Engineering
+54,Microsoft Corporation,,1818,Technology / Engineering
+56,Computer Programmers,,1027,Technology / Engineering
+58,Computer Industry,,1023,Technology / Engineering
+1612,Computer Input-output Equipment,,1025,Technology / Engineering
+1613,Operating Systems (computers),,275,Technology / Engineering
+1615,Technological Innovations,,589,Technology / Engineering
+1616,Electronics,,1198,Technology / Engineering
+1617,Make (sebastopol Calif.),,1759,Technology / Engineering
+1746,Human-machine Interaction,,1533,Technology / Engineering
+2369,Linux,,469,Technology / Engineering
+2370,Linux (computer Operating System),,470,Technology / Engineering
+2373,Operating Systems,,1978,Technology / Engineering
+2379,Unix,,2514,Technology / Engineering
+2623,Xml (document Markup Language),,2620,Technology / Engineering
+2624,Computer Network Protocols,,1026,Technology / Engineering
+296,Reading Level-grade 11,,19,Young Adult
+298,Reading Level-grade 12,,20,Young Adult
+297,Reading Level-grade 10,,24,Young Adult
+295,Reading Level-grade 9,,26,Young Adult
+593,Reading Level-grade 8,,58,Young Adult
+192,Suspense,,141,Mystery / Thriller / Crime

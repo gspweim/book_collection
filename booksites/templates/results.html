@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Books</h2>
+<ul>
+  {% for book in books %}
+    <li>
+      <a href="{{ url_for('book_detail', book_id=book.id) }}">
+	     {% if book.medium_url %}
+	       <img src="{{ book.large_url }}" alt="cover" style="height:150px;">
+	     {% endif %}
+	     {{ book.title }}
+	  </a>
+    </li>
+  {% endfor %}
+</ul>
+{% endblock %}
