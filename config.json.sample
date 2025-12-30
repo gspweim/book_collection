@@ -1,5 +1,6 @@
 {
 	"ROOMS_DIR" : "/home/someuser/place_for_room_textfiles/",
+	"EMAIL" : "youremail",
 	"DB_CONFIG": {
 		"host": "localhost",
 		"user": "dbuser",
